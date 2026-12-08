@@ -1,0 +1,229 @@
+<resources>
+    <string name="app_name">Mobile Wallpaper</string>
+    <string name="app_tagline">Wallpapers that speak to you</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_app_logo">Application logo</string>
+    <string name="cd_category_image">Category preview image</string>
+    <string name="cd_wallpaper_image">Wallpaper image</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_favorites">Open favorites</string>
+    <string name="cd_share">Share wallpaper</string>
+    <string name="cd_favorite">Add or remove favorite</string>
+    <string name="cd_set_wallpaper">Set wallpaper</string>
+    <string name="cd_preview">Preview wallpaper</string>
+    <string name="cd_close">Close preview</string>
+
+    <!-- Wallpaper preview -->
+    <string name="preview_swipe_hint">Swipe up to unlock</string>
+
+    <!-- Screen titles -->
+    <string name="title_home">Explore</string>
+    <string name="title_favorites">Favorites</string>
+
+    <!-- Home -->
+    <string name="label_categories">Categories</string>
+    <string name="pro_badge">PRO</string>
+
+    <!-- Home sections -->
+    <string name="home_greeting">Discover</string>
+    <string name="home_greeting_sub">Wallpapers that speak to you</string>
+    <string name="home_featured">Featured</string>
+    <string name="home_trending">Trending now</string>
+    <string name="home_popular">Popular picks</string>
+    <string name="home_latest">Fresh &amp; new</string>
+    <string name="home_editors">Editor\'s choice</string>
+    <string name="home_categories">Browse categories</string>
+    <string name="home_collections">Collections</string>
+    <string name="home_recently_viewed">Recently viewed</string>
+    <string name="action_see_all">See all</string>
+    <string name="cd_search">Search wallpapers</string>
+    <string name="cd_open_section">Open section</string>
+    <string name="cd_filter">Filter and sort</string>
+    <string name="search_hint">Search wallpapers</string>
+    <string name="featured_cta">Tap to explore</string>
+
+    <!-- Search -->
+    <string name="title_search">Search</string>
+    <string name="search_recent">Recent searches</string>
+    <string name="search_suggestions">Browse by category</string>
+    <string name="search_trending">Trending searches</string>
+    <string name="search_clear">Clear</string>
+    <string name="cd_clear_text">Clear text</string>
+    <string name="search_results_count">%1$d results for \"%2$s\"</string>
+    <string name="search_no_results_title">No matches</string>
+    <string name="search_no_results_message">Try a different keyword or browse a category.</string>
+
+    <!-- Detail extras -->
+    <string name="detail_more_like">More like this</string>
+    <string name="detail_colors">Colours</string>
+    <string name="detail_resolution">%1$d × %2$d · HD</string>
+    <string name="action_report">Report</string>
+    <string name="cd_report">Report wallpaper</string>
+    <string name="report_dialog_title">Report this wallpaper?</string>
+    <string name="report_dialog_message">Tell us if this wallpaper is inappropriate or broken. Our team will review it.</string>
+    <string name="report_submitted">Thanks — we\'ll review this wallpaper</string>
+
+    <!-- Detail actions -->
+    <string name="action_share">Share</string>
+    <string name="action_download">Download</string>
+    <string name="action_favorite">Favorite</string>
+    <string name="action_set_wallpaper">Set Wallpaper</string>
+    <string name="action_set_short">Set</string>
+    <string name="cd_download">Download wallpaper</string>
+
+    <!-- Download feedback -->
+    <string name="progress_downloading">Downloading…</string>
+    <string name="msg_downloaded">Saved to your gallery</string>
+    <string name="error_download_failed">Could not download the wallpaper.</string>
+    <string name="error_permission_needed">Storage permission is required to download.</string>
+
+    <!-- Set wallpaper chooser -->
+    <string name="set_target_title">Set wallpaper on</string>
+
+    <!-- Wallpaper style (static vs scrolling) -->
+    <string name="style_section_label">Wallpaper style</string>
+    <string name="style_static">Static</string>
+    <string name="style_static_desc">Stays fixed</string>
+    <string name="style_moving">Moving</string>
+    <string name="style_moving_desc">Scrolls with pages</string>
+
+    <!-- Live wallpapers -->
+    <string name="title_live_wallpapers">Live Wallpapers</string>
+    <string name="cd_live_wallpapers">Live wallpapers</string>
+    <string name="cd_live_preview">Live wallpaper preview</string>
+    <string name="live_badge">LIVE</string>
+    <string name="action_set_live_wallpaper">Set Live Wallpaper</string>
+    <string name="live_wallpaper_label">Mobile Wallpaper — Live</string>
+    <string name="live_wallpaper_desc">Animated live wallpaper</string>
+    <string name="empty_live_title">No live wallpapers</string>
+    <string name="empty_live_message">Check back soon for animated wallpapers.</string>
+    <string name="error_live_wallpaper">Couldn\'t open live wallpaper settings.</string>
+    <string name="set_target_home">Home screen</string>
+    <string name="set_target_lock">Lock screen</string>
+    <string name="set_target_both">Home &amp; Lock screen</string>
+
+    <!-- Progress / status -->
+    <string name="progress_loading">Loading…</string>
+    <string name="progress_please_wait">Please wait…</string>
+    <string name="progress_applying_wallpaper">Applying wallpaper…</string>
+    <string name="progress_preparing_share">Preparing to share…</string>
+
+    <!-- Success / feedback -->
+    <string name="msg_wallpaper_set">Wallpaper applied successfully</string>
+    <string name="msg_added_favorite">Added to favorites</string>
+    <string name="msg_removed_favorite">Removed from favorites</string>
+    <string name="msg_share_via">Share wallpaper via</string>
+
+    <!-- Errors -->
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_load_failed">Unable to load wallpapers right now.</string>
+    <string name="error_wallpaper_set">Could not set wallpaper. Please try again.</string>
+    <string name="error_share_failed">Could not prepare the image for sharing.</string>
+    <string name="error_no_categories">No wallpapers available yet. Check back soon.</string>
+
+    <!-- No internet dialog -->
+    <string name="no_internet_title">No internet connection</string>
+    <string name="no_internet_message">Please check your connection and try again.</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Onboarding -->
+    <string name="onboard_title_1">Set in a Tap</string>
+    <string name="onboard_subtitle_1">Apply any wallpaper to your home screen, lock screen, or both — instantly.</string>
+    <string name="onboard_title_2">Save to Gallery</string>
+    <string name="onboard_subtitle_2">Download the wallpapers you love and keep them right on your device.</string>
+    <string name="onboard_title_3">Share the Vibe</string>
+    <string name="onboard_subtitle_3">Send wallpapers to your friends and family in just a few seconds.</string>
+    <string name="action_next">Next</string>
+    <string name="action_get_started">Get Started</string>
+    <string name="action_skip">Skip</string>
+    <string name="cd_next">Next</string>
+    <string name="cd_onboarding_image">Onboarding illustration</string>
+
+    <!-- Exit dialog -->
+    <string name="exit_title">Leaving so soon?</string>
+    <string name="exit_message">You can always come back for fresh wallpapers. Are you sure you want to exit?</string>
+    <string name="action_stay">Stay</string>
+    <string name="action_exit">Exit</string>
+    <string name="cd_exit_illustration">Exit illustration</string>
+
+    <!-- Empty states -->
+    <string name="empty_favorites_title">No favorites yet</string>
+    <string name="empty_favorites_message">Tap the heart on any wallpaper to save it here.</string>
+
+    <!-- About &amp; legal -->
+    <string name="about_title">About</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_description">A hand-picked collection of high-quality wallpapers — devotional, nature, and more — with instant apply to your home and lock screens.</string>
+    <string name="feedback_subject">Feedback — Mobile Wallpaper v%1$s</string>
+    <string name="error_no_email">No email app found</string>
+    <string name="legal_privacy_title">Privacy Policy</string>
+    <string name="legal_terms_title">Terms of Use</string>
+    <string name="legal_privacy_body">This app respects your privacy.\n\nWallpapers are streamed from our content library and cached on your device to load faster. Your favorites and download history are stored only on your device and are never uploaded to us.\n\nWe use Google Firebase for anonymous, aggregated analytics and crash reporting to improve stability. This data does not identify you personally and is used solely to make the app better.\n\nWe never sell your data. Clearing the app cache or uninstalling the app removes all locally stored data.\n\nThis is a template policy provided for convenience — replace it with your own before publishing.</string>
+    <string name="legal_terms_body">By using this app you agree to the following terms.\n\nWallpapers are provided for personal, non-commercial use only. You may set them as your device wallpaper and share them, but you may not redistribute or sell them.\n\nThe app is provided \"as is\" without warranty of any kind. We are not liable for any loss arising from its use.\n\nContent may be added, changed, or removed at any time. We reserve the right to update these terms.\n\nThis is a template provided for convenience — replace it with your own before publishing.</string>
+
+    <!-- Library (favorites + downloads) -->
+    <string name="title_library">Library</string>
+    <string name="tab_saved">Saved</string>
+    <string name="tab_downloads">Downloads</string>
+    <string name="empty_downloads_title">No downloads yet</string>
+    <string name="empty_downloads_message">Wallpapers you download will appear here.</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_wallpapers">Wallpapers</string>
+    <string name="nav_live">Live</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Settings -->
+    <string name="title_settings">Settings</string>
+    <string name="settings_rate">Rate this app</string>
+    <string name="settings_rate_desc">Enjoying it? Leave us a review</string>
+    <string name="settings_share">Share app</string>
+    <string name="settings_share_desc">Tell your friends about us</string>
+    <string name="settings_version">App version</string>
+    <string name="settings_footer">Made with ❤ for wallpaper lovers</string>
+
+    <!-- Settings sections -->
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_section_downloads">Downloads &amp; storage</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_desc">Choose how the app looks</string>
+    <string name="settings_dynamic_color">Material You</string>
+    <string name="settings_dynamic_color_desc">Tint the app with your wallpaper colors</string>
+    <string name="settings_download_quality">Download quality</string>
+    <string name="settings_clear_cache">Clear cache</string>
+    <string name="settings_clear_cache_desc">Free up space used by cached images</string>
+    <string name="settings_about">About</string>
+    <string name="settings_about_desc">Learn more about the app</string>
+    <string name="settings_privacy">Privacy policy</string>
+    <string name="settings_terms">Terms of use</string>
+    <string name="settings_feedback">Send feedback</string>
+    <string name="settings_feedback_desc">Report a bug or suggest a feature</string>
+
+    <!-- Theme options -->
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_amoled">AMOLED black</string>
+    <string name="theme_dialog_title">Choose theme</string>
+    <string name="quality_standard">Standard</string>
+    <string name="quality_high">High (recommended)</string>
+    <string name="quality_dialog_title">Download quality</string>
+    <string name="msg_cache_cleared">Cache cleared</string>
+    <string name="msg_theme_dynamic_unavailable">Material You needs Android 12 or newer</string>
+    <string name="share_app_subject">Mobile Wallpaper</string>
+    <string name="share_app_text">Check out Mobile Wallpaper for stunning HD &amp; live wallpapers!\n\nhttps://play.google.com/store/apps/details?id=%1$s</string>
+    <string name="error_no_store">Couldn\'t open the Play Store.</string>
+
+    <!-- Analytics event / param names -->
+    <string name="analytics_screen_home" translatable="false">home</string>
+
+    <plurals name="wallpaper_count">
+        <item quantity="one">%d wallpaper</item>
+        <item quantity="other">%d wallpapers</item>
+    </plurals>
+</resources>

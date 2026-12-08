@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Large portrait (2:3) category card: image + bottom gradient + name (+ count). -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/categoryCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="@dimen/radius_md"
+    app:cardElevation="@dimen/elevation_card"
+    app:rippleColor="?attr/colorPrimary">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/ivCategory"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@color/placeholder_bg"
+            android:contentDescription="@string/cd_category_image"
+            android:scaleType="centerCrop"
+            app:layout_constraintDimensionRatio="H,2:3"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@drawable/bg_category_scrim"
+            app:layout_constraintTop_toTopOf="@id/ivCategory"
+            app:layout_constraintBottom_toBottomOf="@id/ivCategory"
+            app:layout_constraintStart_toStartOf="@id/ivCategory"
+            app:layout_constraintEnd_toEndOf="@id/ivCategory" />
+
+        <TextView
+            android:id="@+id/tvCategoryName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/space_md"
+            android:layout_marginBottom="@dimen/space_xs"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/on_image"
+            android:textSize="@dimen/text_body"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toTopOf="@id/tvCategoryCount"
+            app:layout_constraintStart_toStartOf="@id/ivCategory"
+            app:layout_constraintEnd_toEndOf="@id/ivCategory"
+            app:layout_constraintHorizontal_bias="0"
+            tools:text="Krishna" />
+
+        <TextView
+            android:id="@+id/tvCategoryCount"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/space_md"
+            android:layout_marginBottom="@dimen/space_md"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/on_image_dim"
+            android:textSize="@dimen/text_badge"
+            app:layout_constraintBottom_toBottomOf="@id/ivCategory"
+            app:layout_constraintStart_toStartOf="@id/ivCategory"
+            app:layout_constraintEnd_toEndOf="@id/ivCategory"
+            app:layout_constraintHorizontal_bias="0"
+            tools:text="20 wallpapers" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

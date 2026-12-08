@@ -1,0 +1,7 @@
+<resources>
+    <!--
+        No dark theme override needed: the single Theme.Material3.DayNight base in
+        values/themes.xml drives both modes, and all color roles resolve to the
+        md_* names whose dark values live in values-night/colors.xml.
+    -->
+</resources>

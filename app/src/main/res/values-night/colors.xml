@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    DARK palette overrides. Only names that differ from values/colors.xml are
+    redefined here; brand constants, badges and scrims fall back to values/.
+-->
+<resources>
+
+    <!-- ============ Material 3 roles — DARK ============ -->
+    <color name="md_primary">#FF8A63FF</color>
+    <color name="md_on_primary">#FFFFFFFF</color>
+    <color name="md_primary_container">#FF2C1D66</color>
+    <color name="md_on_primary_container">#FFE7DEFF</color>
+
+    <color name="md_secondary">#FF5AD7E6</color>
+    <color name="md_on_secondary">#FF00363E</color>
+    <color name="md_secondary_container">#FF094E56</color>
+    <color name="md_on_secondary_container">#FFB4F1FA</color>
+
+    <color name="md_tertiary">#FFFFB1C6</color>
+    <color name="md_on_tertiary">#FF63042A</color>
+    <color name="md_tertiary_container">#FF88113F</color>
+    <color name="md_on_tertiary_container">#FFFFD9E2</color>
+
+    <color name="md_background">#FF0E0E12</color>
+    <color name="md_on_background">#FFF4F3F8</color>
+    <color name="md_surface">#FF16161D</color>
+    <color name="md_on_surface">#FFF4F3F8</color>
+    <color name="md_surface_variant">#FF2A2A36</color>
+    <color name="md_on_surface_variant">#FFC7C5D6</color>
+
+    <color name="md_surface_container_lowest">#FF08080C</color>
+    <color name="md_surface_container_low">#FF14141B</color>
+    <color name="md_surface_container">#FF1B1B23</color>
+    <color name="md_surface_container_high">#FF23232D</color>
+    <color name="md_surface_container_highest">#FF2C2C38</color>
+
+    <color name="md_outline">#FF8E8CA0</color>
+    <color name="md_outline_variant">#FF45444F</color>
+
+    <color name="md_error">#FFFFB4AB</color>
+    <color name="md_on_error">#FF690005</color>
+    <color name="md_error_container">#FF93000A</color>
+    <color name="md_on_error_container">#FFFFDAD6</color>
+
+    <color name="md_inverse_surface">#FFE5E1E9</color>
+    <color name="md_inverse_on_surface">#FF16161D</color>
+
+    <!-- ============ Semantic legacy tokens — DARK ============ -->
+    <color name="bg_root">#FF0E0E12</color>
+    <color name="bg_surface">#FF1B1B23</color>
+    <color name="bg_surface_variant">#FF23232D</color>
+    <color name="bg_elevated">#FF2C2C38</color>
+
+    <color name="text_primary">#FFF4F3F8</color>
+    <color name="text_secondary">#FFB6B5C6</color>
+    <color name="text_hint">#FF75748A</color>
+
+    <color name="divider">#22FFFFFF</color>
+    <color name="shimmer_base">#FF1C1C26</color>
+    <color name="shimmer_highlight">#FF262633</color>
+    <color name="placeholder_bg">#FF1C1C26</color>
+</resources>
