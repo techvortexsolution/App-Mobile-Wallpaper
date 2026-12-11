@@ -1,15 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
-    Bottom-nav shell. A full-bleed fragment container hosts the Wallpapers, Live,
-    Favorites and Settings tabs; the floating pill-shaped bar sits on top, anchored
-    to the bottom with side margins so it appears to hover above the content.
--->
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/homeRoot"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/bg_root">
+    android:background="?android:attr/colorBackground">
 
     <FrameLayout
         android:id="@+id/fragmentContainer"

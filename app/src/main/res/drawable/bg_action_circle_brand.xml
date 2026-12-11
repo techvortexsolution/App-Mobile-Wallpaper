@@ -3,10 +3,7 @@
     android:color="#40FFFFFF">
     <item>
         <shape android:shape="oval">
-            <gradient
-                android:startColor="@color/brand_primary"
-                android:endColor="@color/brand_primary_variant"
-                android:angle="45" />
+            <solid android:color="?attr/colorPrimary" />
         </shape>
     </item>
 </ripple>

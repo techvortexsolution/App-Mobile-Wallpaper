@@ -7,81 +7,31 @@
     android:layout_height="match_parent"
     android:background="?android:attr/colorBackground">
 
-    <!-- Blurred backdrop + scrim -->
+    <!-- Blurred backdrop (visible during crossfade/entrance) -->
     <ImageView
         android:id="@+id/ivBlurBg"
         android:layout_width="0dp"
         android:layout_height="0dp"
         android:contentDescription="@null"
         android:scaleType="centerCrop"
-        app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
-
-    <View
-        android:id="@+id/vScrim"
-        android:layout_width="0dp"
-        android:layout_height="0dp"
-        android:background="@drawable/bg_detail_scrim"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
-
-    <!-- Top controls -->
-    <ImageButton
-        android:id="@+id/btnBack"
-        android:layout_width="@dimen/_40sdp"
-        android:layout_height="@dimen/_40sdp"
-        android:layout_margin="@dimen/space_lg"
-        android:background="@drawable/bg_circle_scrim"
-        android:contentDescription="@string/cd_back"
-        android:src="@drawable/ic_arrow_back"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:tint="@color/on_image" />
-
-    <ImageButton
-        android:id="@+id/btnReport"
-        android:layout_width="@dimen/_40sdp"
-        android:layout_height="@dimen/_40sdp"
-        android:layout_marginTop="@dimen/space_lg"
-        android:layout_marginEnd="@dimen/space_lg"
-        android:background="@drawable/bg_circle_scrim"
-        android:contentDescription="@string/cd_report"
-        android:src="@drawable/ic_flag"
-        app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:tint="@color/on_image" />
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
 
-    <ImageButton
-        android:id="@+id/btnPreview"
-        android:layout_width="@dimen/_40sdp"
-        android:layout_height="@dimen/_40sdp"
-        android:layout_marginEnd="@dimen/space_sm"
-        android:background="@drawable/bg_circle_scrim"
-        android:contentDescription="@string/cd_preview"
-        android:src="@drawable/ic_preview"
-        app:layout_constraintTop_toTopOf="@id/btnReport"
-        app:layout_constraintBottom_toBottomOf="@id/btnReport"
-        app:layout_constraintEnd_toStartOf="@id/btnReport"
-        app:tint="@color/on_image" />
-
-    <!-- Framed sharp preview, sized to the gap between the top bar and the panel -->
+    <!-- Full-bleed edge-to-edge wallpaper showcase -->
     <com.google.android.material.card.MaterialCardView
         android:id="@+id/previewCard"
         android:layout_width="0dp"
         android:layout_height="0dp"
-        android:layout_marginTop="@dimen/space_md"
-        android:layout_marginBottom="@dimen/space_lg"
-        app:cardCornerRadius="@dimen/radius_lg"
-        app:cardElevation="@dimen/_10sdp"
-        app:layout_constraintDimensionRatio="W,9:16"
-        app:layout_constraintTop_toBottomOf="@id/btnBack"
-        app:layout_constraintBottom_toTopOf="@id/panel"
+        app:cardBackgroundColor="@android:color/transparent"
+        app:cardCornerRadius="0dp"
+        app:cardElevation="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent">
+        app:layout_constraintTop_toTopOf="parent"
+        app:strokeWidth="0dp">
 
         <ImageView
             android:id="@+id/ivWallpaper"
@@ -100,16 +50,69 @@
             app:indicatorColor="@color/on_image" />
     </com.google.android.material.card.MaterialCardView>
 
-    <!-- Info + actions panel -->
+    <View
+        android:id="@+id/vScrim"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/bg_detail_scrim"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Top frosted glass controls -->
+    <ImageButton
+        android:id="@+id/btnBack"
+        android:layout_width="@dimen/_40sdp"
+        android:layout_height="@dimen/_40sdp"
+        android:layout_margin="@dimen/space_lg"
+        android:background="@drawable/bg_glass_circle"
+        android:contentDescription="@string/cd_back"
+        android:src="@drawable/ic_arrow_back"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="@color/on_image" />
+
+    <ImageButton
+        android:id="@+id/btnReport"
+        android:layout_width="@dimen/_40sdp"
+        android:layout_height="@dimen/_40sdp"
+        android:layout_marginTop="@dimen/space_lg"
+        android:layout_marginEnd="@dimen/space_lg"
+        android:background="@drawable/bg_glass_circle"
+        android:contentDescription="@string/cd_report"
+        android:src="@drawable/ic_flag"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="@color/on_image" />
+
+    <ImageButton
+        android:id="@+id/btnPreview"
+        android:layout_width="@dimen/_40sdp"
+        android:layout_height="@dimen/_40sdp"
+        android:layout_marginEnd="@dimen/space_sm"
+        android:background="@drawable/bg_glass_circle"
+        android:contentDescription="@string/cd_preview"
+        android:src="@drawable/ic_preview"
+        app:layout_constraintBottom_toBottomOf="@id/btnReport"
+        app:layout_constraintEnd_toStartOf="@id/btnReport"
+        app:layout_constraintTop_toTopOf="@id/btnReport"
+        app:tint="@color/on_image" />
+
+    <!-- Floating Obsidian Glass Control Deck -->
     <com.google.android.material.card.MaterialCardView
         android:id="@+id/panel"
-        android:layout_width="match_parent"
+        android:layout_width="0dp"
         android:layout_height="wrap_content"
-        app:cardBackgroundColor="?attr/colorSurface"
+        android:layout_marginHorizontal="@dimen/space_md"
+        android:layout_marginBottom="@dimen/space_md"
+        app:cardBackgroundColor="@color/glass_surface_strong"
         app:cardCornerRadius="@dimen/radius_xl"
-        app:cardElevation="@dimen/_6sdp"
+        app:cardElevation="@dimen/elevation_raised"
         app:layout_constraintBottom_toBottomOf="parent"
-        app:strokeColor="?attr/colorOutlineVariant"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:strokeColor="@color/glass_stroke"
         app:strokeWidth="1dp">
 
         <LinearLayout
@@ -120,7 +123,7 @@
             android:paddingTop="@dimen/space_lg"
             android:paddingBottom="@dimen/space_md">
 
-            <!-- Title + resolution -->
+            <!-- Title + resolution + palette swatches -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -142,7 +145,7 @@
                         android:textColor="?attr/colorOnSurface"
                         android:textSize="@dimen/text_title"
                         android:textStyle="bold"
-                        tools:text="Krishna" />
+                        tools:text="Cosmic Horizon" />
 
                     <TextView
                         android:id="@+id/tvResolution"
@@ -165,23 +168,23 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="@dimen/space_lg"
+                android:layout_marginTop="@dimen/space_md"
                 android:baselineAligned="false"
                 android:gravity="center_vertical"
                 android:orientation="horizontal">
 
                 <FrameLayout
                     android:id="@+id/actionFavorite"
-                    android:layout_width="@dimen/_46sdp"
-                    android:layout_height="@dimen/_46sdp"
+                    android:layout_width="@dimen/_42sdp"
+                    android:layout_height="@dimen/_42sdp"
                     android:background="@drawable/bg_icon_button"
                     android:clickable="true"
                     android:focusable="true">
 
                     <ImageView
                         android:id="@+id/ivFavorite"
-                        android:layout_width="@dimen/icon_md"
-                        android:layout_height="@dimen/icon_md"
+                        android:layout_width="@dimen/icon_sm"
+                        android:layout_height="@dimen/icon_sm"
                         android:layout_gravity="center"
                         android:contentDescription="@string/cd_favorite"
                         android:src="@drawable/ic_favorite_border"
@@ -190,16 +193,16 @@
 
                 <FrameLayout
                     android:id="@+id/actionShare"
-                    android:layout_width="@dimen/_46sdp"
-                    android:layout_height="@dimen/_46sdp"
+                    android:layout_width="@dimen/_42sdp"
+                    android:layout_height="@dimen/_42sdp"
                     android:layout_marginStart="@dimen/space_sm"
                     android:background="@drawable/bg_icon_button"
                     android:clickable="true"
                     android:focusable="true">
 
                     <ImageView
-                        android:layout_width="@dimen/icon_md"
-                        android:layout_height="@dimen/icon_md"
+                        android:layout_width="@dimen/icon_sm"
+                        android:layout_height="@dimen/icon_sm"
                         android:layout_gravity="center"
                         android:contentDescription="@string/cd_share"
                         android:src="@drawable/ic_share"
@@ -208,44 +211,64 @@
 
                 <FrameLayout
                     android:id="@+id/actionDownload"
-                    android:layout_width="@dimen/_46sdp"
-                    android:layout_height="@dimen/_46sdp"
+                    android:layout_width="@dimen/_42sdp"
+                    android:layout_height="@dimen/_42sdp"
                     android:layout_marginStart="@dimen/space_sm"
                     android:background="@drawable/bg_icon_button"
                     android:clickable="true"
                     android:focusable="true">
 
                     <ImageView
-                        android:layout_width="@dimen/icon_md"
-                        android:layout_height="@dimen/icon_md"
+                        android:layout_width="@dimen/icon_sm"
+                        android:layout_height="@dimen/icon_sm"
                         android:layout_gravity="center"
                         android:contentDescription="@string/cd_download"
                         android:src="@drawable/ic_download"
                         app:tint="?attr/colorOnSurface" />
                 </FrameLayout>
 
-                <com.google.android.material.button.MaterialButton
+                <LinearLayout
                     android:id="@+id/actionSet"
                     android:layout_width="0dp"
-                    android:layout_height="@dimen/_46sdp"
-                    android:layout_marginStart="@dimen/space_md"
+                    android:layout_height="@dimen/_42sdp"
+                    android:layout_marginStart="@dimen/space_sm"
                     android:layout_weight="1"
-                    android:text="@string/action_set_wallpaper"
-                    android:textAppearance="?attr/textAppearanceLabelLarge"
-                    app:cornerRadius="@dimen/radius_pill"
-                    app:icon="@drawable/ic_image"
-                    app:iconGravity="textStart" />
+                    android:background="@drawable/bg_button_primary"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="@dimen/space_md">
+
+                    <ImageView
+                        android:layout_width="@dimen/icon_sm"
+                        android:layout_height="@dimen/icon_sm"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_image"
+                        app:tint="@color/white" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/space_xs"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="@string/action_set_wallpaper"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/text_body_sm"
+                        android:textStyle="bold" />
+                </LinearLayout>
             </LinearLayout>
 
-            <!-- Related -->
+            <!-- Related rail -->
             <TextView
                 android:id="@+id/tvRelatedLabel"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="@dimen/space_lg"
+                android:layout_marginTop="@dimen/space_md"
                 android:text="@string/detail_more_like"
-                android:textColor="?attr/colorOnBackground"
-                android:textSize="@dimen/text_title_sm"
+                android:textColor="?attr/colorOnSurface"
+                android:textSize="@dimen/text_body"
                 android:textStyle="bold"
                 android:visibility="gone" />
 

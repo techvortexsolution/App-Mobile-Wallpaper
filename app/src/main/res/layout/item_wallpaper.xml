@@ -4,17 +4,17 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_margin="@dimen/grid_gap"
-    app:cardBackgroundColor="@color/bg_surface"
+    app:cardBackgroundColor="@color/placeholder_bg"
     app:cardCornerRadius="@dimen/radius_md"
-    app:cardElevation="@dimen/_2sdp"
-    app:rippleColor="@color/brand_primary">
+    app:cardElevation="@dimen/elevation_card"
+    app:rippleColor="?attr/colorPrimary"
+    app:strokeColor="@color/glass_stroke"
+    app:strokeWidth="1dp">
 
     <FrameLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content">
 
-        <!-- Height is assigned per-position in WallpaperAdapter to create the
-             staggered mosaic; the value here is only a design-time default. -->
         <ImageView
             android:id="@+id/ivWallpaper"
             android:layout_width="match_parent"
@@ -23,30 +23,15 @@
             android:contentDescription="@string/cd_wallpaper_image"
             android:scaleType="centerCrop" />
 
-        <LinearLayout
+        <com.google.android.material.progressindicator.CircularProgressIndicator
             android:id="@+id/wallpaperLoading"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="center"
-            android:gravity="center"
-            android:orientation="vertical">
-
-            <com.google.android.material.progressindicator.CircularProgressIndicator
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:indeterminate="true"
-                app:indicatorColor="@color/brand_primary"
-                app:indicatorSize="@dimen/_26sdp"
-                app:trackThickness="@dimen/_2sdp" />
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="@dimen/space_sm"
-                android:text="@string/progress_loading"
-                android:textColor="@color/text_secondary"
-                android:textSize="@dimen/text_caption" />
-        </LinearLayout>
+            android:indeterminate="true"
+            app:indicatorColor="?attr/colorPrimary"
+            app:indicatorSize="@dimen/_22sdp"
+            app:trackThickness="@dimen/_2sdp" />
 
         <TextView
             android:id="@+id/tvPro"

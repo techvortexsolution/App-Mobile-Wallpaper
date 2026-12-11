@@ -1,13 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-    LIGHT palette (default / day). Dark overrides live in values-night/colors.xml.
-
-    The file is split into three layers:
-      1. Constants      — brand + fixed colors that never change between themes.
-      2. Material 3 roles (md_*) — the full M3 color system, mapped onto theme
-         attributes in themes.xml so redesigned screens use ?attr/colorSurface etc.
-      3. Semantic legacy tokens — bg_root / text_primary / … kept so existing
-         screens adapt automatically (same names, day/night values).
+    Obsidian Glass — LIGHT palette (frosted alabaster day mode).
+    Dark overrides live in values-night/colors.xml.
 -->
 <resources>
 
@@ -15,82 +9,102 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 
-    <!-- Brand palette. colorPrimary stays vivid in both themes for a branded feel. -->
-    <color name="brand_primary">#FF7C4DFF</color>
-    <color name="brand_primary_variant">#FF651FFF</color>
-    <color name="brand_secondary">#FF00E5FF</color>
+    <!-- Brand palette: single cohesive Electric Indigo theme accent -->
+    <color name="brand_primary">#FF7B61FF</color>
+    <color name="brand_primary_variant">#FF7B61FF</color>
+    <color name="brand_secondary">#FF7B61FF</color>
     <color name="brand_on_primary">#FFFFFFFF</color>
-    <color name="brand_gradient_start">#FF7C4DFF</color>
-    <color name="brand_gradient_end">#FF00E5FF</color>
+    <color name="brand_gradient_start">#FF7B61FF</color>
+    <color name="brand_gradient_end">#FF7B61FF</color>
 
-    <!-- Fixed accents / overlays (identical in both themes) -->
+    <!-- Fixed accents / overlays -->
     <color name="favorite_active">#FFFF4D6D</color>
     <color name="pro_badge">#FFFFC107</color>
-    <color name="pro_badge_text">#FF1A1A1A</color>
-    <color name="scrim">#99000000</color>
-    <color name="scrim_strong">#CC000000</color>
-    <color name="scrim_soft">#66000000</color>
+    <color name="pro_badge_text">#FF11131E</color>
+    <color name="scrim">#99090A0F</color>
+    <color name="scrim_strong">#CC090A0F</color>
+    <color name="scrim_soft">#66090A0F</color>
     <color name="on_image">#FFFFFFFF</color>
-    <color name="on_image_dim">#B3FFFFFF</color>
+    <color name="on_image_dim">#B8FFFFFF</color>
 
-    <!-- Splash gradient (branded, dark regardless of theme) -->
-    <color name="splash_gradient_start">#FF120B2E</color>
-    <color name="splash_gradient_center">#FF3B1F7A</color>
-    <color name="splash_gradient_end">#FF7C4DFF</color>
+    <!-- Frosted overlay on top of artwork (always dark translucent for crisp white text) -->
+    <color name="glass_card_overlay">#B8090A0F</color>
+    <color name="glass_card_overlay_stroke">#2EFFFFFF</color>
+
+    <!-- Splash gradient (Obsidian midnight studio, theme-independent) -->
+    <color name="splash_gradient_start">#FF090A0F</color>
+    <color name="splash_gradient_center">#FF1A1642</color>
+    <color name="splash_gradient_end">#FF5B42F3</color>
 
     <!-- ============ 2. Material 3 roles — LIGHT ============ -->
-    <color name="md_primary">#FF6D3EE6</color>
+    <color name="md_primary">#FF6B4EFF</color>
     <color name="md_on_primary">#FFFFFFFF</color>
-    <color name="md_primary_container">#FFE9DDFF</color>
-    <color name="md_on_primary_container">#FF22005D</color>
+    <color name="md_primary_container">#FFE7E2FF</color>
+    <color name="md_on_primary_container">#FF1D0D66</color>
 
-    <color name="md_secondary">#FF0E97A8</color>
+    <color name="md_secondary">#FF6B4EFF</color>
     <color name="md_on_secondary">#FFFFFFFF</color>
-    <color name="md_secondary_container">#FFB4F1FA</color>
-    <color name="md_on_secondary_container">#FF00363E</color>
+    <color name="md_secondary_container">#FFE7E2FF</color>
+    <color name="md_on_secondary_container">#FF1D0D66</color>
 
-    <color name="md_tertiary">#FFB60C55</color>
+    <color name="md_tertiary">#FFD81B60</color>
     <color name="md_on_tertiary">#FFFFFFFF</color>
-    <color name="md_tertiary_container">#FFFFD9E2</color>
-    <color name="md_on_tertiary_container">#FF3E0018</color>
+    <color name="md_tertiary_container">#FFFFD9E3</color>
+    <color name="md_on_tertiary_container">#FF3F0019</color>
 
-    <color name="md_background">#FFF6F6FB</color>
-    <color name="md_on_background">#FF16161D</color>
+    <color name="md_background">#FFF3F5FC</color>
+    <color name="md_on_background">#FF11131E</color>
     <color name="md_surface">#FFFFFFFF</color>
-    <color name="md_on_surface">#FF16161D</color>
-    <color name="md_surface_variant">#FFE6E4F0</color>
-    <color name="md_on_surface_variant">#FF48475A</color>
+    <color name="md_on_surface">#FF11131E</color>
+    <color name="md_surface_variant">#FFE5E8F5</color>
+    <color name="md_on_surface_variant">#FF51556E</color>
 
     <color name="md_surface_container_lowest">#FFFFFFFF</color>
-    <color name="md_surface_container_low">#FFF3F2FA</color>
-    <color name="md_surface_container">#FFEEEDF6</color>
-    <color name="md_surface_container_high">#FFE8E7F2</color>
-    <color name="md_surface_container_highest">#FFE2E1EE</color>
+    <color name="md_surface_container_low">#FFF7F8FD</color>
+    <color name="md_surface_container">#FFEDF0FA</color>
+    <color name="md_surface_container_high">#FFE4E8F6</color>
+    <color name="md_surface_container_highest">#FFDCE1F2</color>
 
-    <color name="md_outline">#FF7A788C</color>
-    <color name="md_outline_variant">#FFC9C7D6</color>
+    <color name="md_outline">#FF7A7F99</color>
+    <color name="md_outline_variant">#FFD0D6EC</color>
 
     <color name="md_error">#FFBA1A1A</color>
     <color name="md_on_error">#FFFFFFFF</color>
     <color name="md_error_container">#FFFFDAD6</color>
     <color name="md_on_error_container">#FF410002</color>
 
-    <color name="md_inverse_surface">#FF2E2E38</color>
-    <color name="md_inverse_on_surface">#FFF3F0F7</color>
-    <color name="md_scrim">#FF000000</color>
+    <color name="md_inverse_surface">#FF1E2130</color>
+    <color name="md_inverse_on_surface">#FFF3F5FC</color>
+    <color name="md_scrim">#FF090A0F</color>
 
-    <!-- ============ 3. Semantic legacy tokens — LIGHT ============ -->
-    <color name="bg_root">#FFF6F6FB</color>
+    <!-- ============ 3. Obsidian Glass surface & badge tokens — LIGHT ============ -->
+    <color name="glass_surface">#D9FFFFFF</color>
+    <color name="glass_surface_strong">#EBFFFFFF</color>
+    <color name="glass_stroke">#2211131E</color>
+
+    <color name="tint_indigo_bg">#1F6246EA</color>
+    <color name="tint_indigo_fg">#FF5B42F3</color>
+    <color name="tint_cyan_bg">#1F009AA6</color>
+    <color name="tint_cyan_fg">#FF00838F</color>
+    <color name="tint_rose_bg">#1FE91E63</color>
+    <color name="tint_rose_fg">#FFD81B60</color>
+    <color name="tint_emerald_bg">#1F00A86B</color>
+    <color name="tint_emerald_fg">#FF008955</color>
+    <color name="tint_amber_bg">#24F59E0B</color>
+    <color name="tint_amber_fg">#FFD97706</color>
+
+    <!-- ============ 4. Semantic legacy tokens — LIGHT ============ -->
+    <color name="bg_root">#FFF3F5FC</color>
     <color name="bg_surface">#FFFFFFFF</color>
-    <color name="bg_surface_variant">#FFEEEDF6</color>
+    <color name="bg_surface_variant">#FFE9EDF8</color>
     <color name="bg_elevated">#FFFFFFFF</color>
 
-    <color name="text_primary">#FF16161D</color>
-    <color name="text_secondary">#FF56566B</color>
-    <color name="text_hint">#FF8E8DA3</color>
+    <color name="text_primary">#FF11131E</color>
+    <color name="text_secondary">#FF51556E</color>
+    <color name="text_hint">#FF888CA6</color>
 
-    <color name="divider">#1A11111C</color>
-    <color name="shimmer_base">#FFE9E9F1</color>
-    <color name="shimmer_highlight">#FFF6F6FC</color>
-    <color name="placeholder_bg">#FFE9E9F1</color>
+    <color name="divider">#1A11131E</color>
+    <color name="shimmer_base">#FFE5E8F4</color>
+    <color name="shimmer_highlight">#FFF3F5FC</color>
+    <color name="placeholder_bg">#FFE5E8F4</color>
 </resources>

@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Full-span header for the home grid: one auto-scrolling banner carousel + dots. -->
+<!-- Full-span header for the home grid: 3D-peek banner carousel + dots. -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
+    android:clipChildren="false"
+    android:clipToPadding="false"
     android:orientation="vertical"
     android:paddingTop="@dimen/space_xs"
     android:paddingBottom="@dimen/space_sm">
@@ -10,14 +12,17 @@
     <androidx.viewpager2.widget.ViewPager2
         android:id="@+id/bannerPager"
         android:layout_width="match_parent"
-        android:layout_height="@dimen/banner_height" />
+        android:layout_height="@dimen/banner_height"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:paddingHorizontal="@dimen/space_md" />
 
     <LinearLayout
         android:id="@+id/bannerDots"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="center_horizontal"
-        android:layout_marginTop="@dimen/space_md"
+        android:layout_marginTop="@dimen/space_sm"
         android:gravity="center"
         android:orientation="horizontal" />
 </LinearLayout>

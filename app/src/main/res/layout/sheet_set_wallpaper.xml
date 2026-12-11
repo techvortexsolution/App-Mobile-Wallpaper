@@ -23,7 +23,7 @@
         android:layout_marginStart="@dimen/space_sm"
         android:layout_marginBottom="@dimen/space_sm"
         android:text="@string/style_section_label"
-        android:textColor="@color/text_primary"
+        android:textColor="?attr/colorOnSurface"
         android:textSize="@dimen/text_title"
         android:textStyle="bold" />
 
@@ -71,7 +71,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="@dimen/_2sdp"
                 android:text="@string/style_static_desc"
-                android:textColor="@color/text_hint"
+                android:textColor="?attr/colorOnSurfaceVariant"
                 android:textSize="@dimen/_12ssp" />
         </LinearLayout>
 
@@ -112,7 +112,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="@dimen/_2sdp"
                 android:text="@string/style_moving_desc"
-                android:textColor="@color/text_hint"
+                android:textColor="?attr/colorOnSurfaceVariant"
                 android:textSize="@dimen/_12ssp" />
         </LinearLayout>
     </LinearLayout>
@@ -123,7 +123,7 @@
         android:layout_marginStart="@dimen/space_sm"
         android:layout_marginBottom="@dimen/space_sm"
         android:text="@string/set_target_title"
-        android:textColor="@color/text_primary"
+        android:textColor="?attr/colorOnSurface"
         android:textSize="@dimen/text_title"
         android:textStyle="bold" />
 

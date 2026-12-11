@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace 'com.example.mobilewallpaper'
+    namespace 'com.vortex.visora.wallpaper'
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
@@ -13,7 +13,7 @@ android {
     }
 
     defaultConfig {
-        applicationId "com.example.mobilewallpaper"
+        applicationId "com.vortex.visora.wallpaper"
         minSdk 24
         targetSdk 36
         versionCode 1
@@ -62,6 +62,8 @@ dependencies {
     implementation libs.fragment
     implementation libs.swiperefreshlayout
     implementation libs.core.splashscreen
+    implementation libs.work.runtime
+    implementation libs.play.app.update
 
     // Scalable size units (sdp/ssp) — responsive dimensions across all screen sizes
     implementation libs.sdp.android
@@ -76,6 +78,7 @@ dependencies {
     implementation libs.firebase.crashlytics
     implementation libs.firebase.database
     implementation libs.firebase.config
+    implementation libs.firebase.messaging
 
     // Image loading (OkHttp integration handles Google Drive's long redirect chains)
     implementation libs.glide

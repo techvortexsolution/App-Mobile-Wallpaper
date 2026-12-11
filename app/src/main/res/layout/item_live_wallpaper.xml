@@ -5,10 +5,12 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_margin="@dimen/grid_gap"
-    app:cardBackgroundColor="@color/bg_surface"
+    app:cardBackgroundColor="@color/placeholder_bg"
     app:cardCornerRadius="@dimen/radius_md"
-    app:cardElevation="@dimen/_2sdp"
-    app:rippleColor="@color/brand_primary">
+    app:cardElevation="@dimen/elevation_card"
+    app:rippleColor="?attr/colorPrimary"
+    app:strokeColor="@color/glass_stroke"
+    app:strokeWidth="1dp">
 
     <FrameLayout
         android:layout_width="match_parent"
@@ -24,11 +26,11 @@
 
         <View
             android:layout_width="match_parent"
-            android:layout_height="@dimen/_80sdp"
+            android:layout_height="@dimen/_88sdp"
             android:layout_gravity="bottom"
             android:background="@drawable/bg_scrim_bottom" />
 
-        <!-- LIVE badge -->
+        <!-- Frosted LIVE pill badge -->
         <LinearLayout
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -38,35 +40,41 @@
             android:gravity="center_vertical"
             android:orientation="horizontal"
             android:paddingHorizontal="@dimen/space_sm"
-            android:paddingVertical="@dimen/_2sdp">
+            android:paddingVertical="@dimen/_3sdp">
 
             <ImageView
-                android:layout_width="@dimen/_12sdp"
-                android:layout_height="@dimen/_12sdp"
+                android:layout_width="@dimen/_11sdp"
+                android:layout_height="@dimen/_11sdp"
                 android:contentDescription="@null"
                 android:src="@drawable/ic_play_circle"
-                app:tint="@color/white" />
+                app:tint="?attr/colorPrimary" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="@dimen/_3sdp"
-                android:letterSpacing="0.05"
+                android:letterSpacing="0.06"
                 android:text="@string/live_badge"
-                android:textColor="@color/white"
+                android:textColor="@color/on_image"
                 android:textSize="@dimen/text_badge"
                 android:textStyle="bold" />
         </LinearLayout>
 
-        <!-- Centered play affordance -->
-        <ImageView
-            android:layout_width="@dimen/_46sdp"
-            android:layout_height="@dimen/_46sdp"
+        <!-- Centered frosted play orb -->
+        <FrameLayout
+            android:layout_width="@dimen/_42sdp"
+            android:layout_height="@dimen/_42sdp"
             android:layout_gravity="center"
-            android:alpha="0.92"
-            android:contentDescription="@null"
-            android:src="@drawable/ic_play_circle"
-            app:tint="@color/white" />
+            android:background="@drawable/bg_glass_circle">
+
+            <ImageView
+                android:layout_width="@dimen/_22sdp"
+                android:layout_height="@dimen/_22sdp"
+                android:layout_gravity="center"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_play_circle"
+                app:tint="@color/on_image" />
+        </FrameLayout>
 
         <TextView
             android:id="@+id/tvName"
@@ -76,9 +84,9 @@
             android:ellipsize="end"
             android:maxLines="1"
             android:padding="@dimen/space_md"
-            android:textColor="@color/white"
-            android:textSize="@dimen/text_body"
+            android:textColor="@color/on_image"
+            android:textSize="@dimen/text_body_sm"
             android:textStyle="bold"
-            tools:text="Live Wallpaper" />
+            tools:text="Aurora Pulse" />
     </FrameLayout>
 </com.google.android.material.card.MaterialCardView>

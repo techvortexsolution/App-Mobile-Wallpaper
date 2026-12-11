@@ -54,7 +54,7 @@
             android:id="@+id/tvTitle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:textColor="@color/text_primary"
+            android:textColor="?attr/colorOnBackground"
             android:textSize="@dimen/_24ssp"
             android:textStyle="bold"
             tools:text="Set in a Tap" />
@@ -65,7 +65,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="@dimen/space_sm"
             android:lineSpacingMultiplier="1.2"
-            android:textColor="@color/text_secondary"
+            android:textColor="?attr/colorOnSurfaceVariant"
             android:textSize="@dimen/text_body"
             tools:text="Apply any wallpaper to your home, lock, or both screens instantly." />
     </LinearLayout>

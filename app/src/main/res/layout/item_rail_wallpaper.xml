@@ -4,10 +4,13 @@
     android:id="@+id/railCard"
     android:layout_width="@dimen/rail_card_width"
     android:layout_height="@dimen/rail_card_height"
-    android:layout_marginEnd="@dimen/space_md"
+    android:layout_marginEnd="@dimen/space_sm"
+    app:cardBackgroundColor="@color/placeholder_bg"
     app:cardCornerRadius="@dimen/radius_md"
     app:cardElevation="@dimen/elevation_card"
-    app:rippleColor="?attr/colorPrimary">
+    app:rippleColor="?attr/colorPrimary"
+    app:strokeColor="@color/glass_stroke"
+    app:strokeWidth="1dp">
 
     <FrameLayout
         android:layout_width="match_parent"
@@ -27,8 +30,8 @@
             android:layout_height="wrap_content"
             android:layout_gravity="center"
             android:indeterminate="true"
-            app:indicatorColor="@color/on_image"
-            app:indicatorSize="@dimen/_22sdp"
+            app:indicatorColor="?attr/colorPrimary"
+            app:indicatorSize="@dimen/_20sdp"
             app:trackThickness="@dimen/_2sdp" />
 
         <TextView

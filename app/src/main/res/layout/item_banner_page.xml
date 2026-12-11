@@ -5,40 +5,88 @@
     android:id="@+id/bannerCard"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:layout_marginHorizontal="@dimen/space_xs"
+    app:cardBackgroundColor="@color/placeholder_bg"
     app:cardCornerRadius="@dimen/radius_lg"
     app:cardElevation="@dimen/elevation_card"
-    app:rippleColor="?attr/colorPrimary">
+    app:rippleColor="?attr/colorPrimary"
+    app:strokeColor="@color/glass_card_overlay_stroke"
+    app:strokeWidth="1dp">
 
     <FrameLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent">
 
+        <!-- Ambient blurred backdrop filling the wide card -->
         <ImageView
-            android:id="@+id/ivBanner"
+            android:id="@+id/ivBannerBg"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:background="@color/placeholder_bg"
-            android:contentDescription="@string/cd_wallpaper_image"
+            android:contentDescription="@null"
             android:scaleType="centerCrop" />
 
         <View
             android:layout_width="match_parent"
-            android:layout_height="@dimen/_72sdp"
+            android:layout_height="match_parent"
+            android:background="@color/scrim_soft" />
+
+        <!-- Full-view centered wallpaper (no cropping) -->
+        <ImageView
+            android:id="@+id/ivBanner"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_gravity="center"
+            android:layout_marginVertical="@dimen/space_sm"
+            android:contentDescription="@string/cd_wallpaper_image"
+            android:scaleType="fitCenter" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_96sdp"
             android:layout_gravity="bottom"
             android:background="@drawable/bg_card_scrim_lg" />
 
-        <TextView
-            android:id="@+id/tvBannerTitle"
-            android:layout_width="wrap_content"
+        <LinearLayout
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_gravity="bottom|start"
-            android:layout_margin="@dimen/space_lg"
-            android:ellipsize="end"
-            android:letterSpacing="0.01"
-            android:maxLines="1"
-            android:textColor="@color/on_image"
-            android:textSize="@dimen/text_title"
-            android:textStyle="bold"
-            tools:text="Krishna" />
+            android:layout_gravity="bottom"
+            android:orientation="vertical"
+            android:padding="@dimen/space_lg">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_glass_badge_overlay"
+                android:letterSpacing="0.08"
+                android:paddingHorizontal="@dimen/space_sm"
+                android:paddingVertical="@dimen/_3sdp"
+                android:text="@string/home_featured"
+                android:textAllCaps="true"
+                android:textColor="?attr/colorPrimary"
+                android:textSize="@dimen/text_badge"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvBannerTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_xs"
+                android:ellipsize="end"
+                android:letterSpacing="-0.01"
+                android:maxLines="1"
+                android:textColor="@color/on_image"
+                android:textSize="@dimen/text_title"
+                android:textStyle="bold"
+                tools:text="Cosmic Horizon" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_1sdp"
+                android:text="@string/featured_cta"
+                android:textColor="@color/on_image_dim"
+                android:textSize="@dimen/text_caption_sm" />
+        </LinearLayout>
     </FrameLayout>
 </com.google.android.material.card.MaterialCardView>

@@ -39,10 +39,12 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="@dimen/space_xl"
-            android:letterSpacing="0.03"
+            android:gravity="center"
+            android:letterSpacing="0.02"
+            android:paddingHorizontal="@dimen/space_lg"
             android:text="@string/app_name"
             android:textColor="@color/white"
-            android:textSize="@dimen/_28ssp"
+            android:textSize="@dimen/_22ssp"
             android:textStyle="bold" />
 
         <!-- Gradient accent underline -->

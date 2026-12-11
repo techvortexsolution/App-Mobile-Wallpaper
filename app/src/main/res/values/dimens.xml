@@ -40,9 +40,9 @@
     <dimen name="icon_md">@dimen/_24sdp</dimen>
     <dimen name="icon_lg">@dimen/_28sdp</dimen>
     <dimen name="hero_card_height">@dimen/_240sdp</dimen>
-    <dimen name="banner_height">@dimen/_170sdp</dimen>
-    <dimen name="rail_card_width">@dimen/_140sdp</dimen>
-    <dimen name="rail_card_height">@dimen/_210sdp</dimen>
+    <dimen name="banner_height">@dimen/_210sdp</dimen>
+    <dimen name="rail_card_width">@dimen/_124sdp</dimen>
+    <dimen name="rail_card_height">@dimen/_184sdp</dimen>
     <dimen name="category_chip_size">@dimen/_96sdp</dimen>
     <dimen name="section_gap">@dimen/_22sdp</dimen>
     <dimen name="dot_size">@dimen/_6sdp</dimen>

@@ -1,113 +1,156 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-    Floating pill-shaped bottom navigation bar. Each tab is a FrameLayout holding a
-    fixed-size ImageView; the ImageView mirrors its parent's selected state
-    (duplicateParentState) so the active-circle background and icon tint switch
-    together when the host toggles setSelected() on the tab.
+    Obsidian Glass floating frosted dock. The active tab expands into a glowing
+    indigo pill with icon + micro-label; inactive tabs show icons only.
 -->
 <com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/bottomNavCard"
     android:layout_width="match_parent"
     android:layout_height="@dimen/bottom_nav_height"
-    app:cardBackgroundColor="@color/bg_elevated"
+    app:cardBackgroundColor="@color/glass_surface_strong"
     app:cardCornerRadius="@dimen/bottom_nav_radius"
-    app:cardElevation="@dimen/elevation_card"
-    app:strokeColor="@color/divider"
+    app:cardElevation="@dimen/elevation_raised"
+    app:strokeColor="@color/glass_stroke"
     app:strokeWidth="1dp">
 
     <LinearLayout
+        android:id="@+id/bottomNavRow"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
+        android:gravity="center_vertical"
         android:orientation="horizontal"
         android:paddingHorizontal="@dimen/space_sm">
 
-        <FrameLayout
+        <LinearLayout
             android:id="@+id/navWallpapers"
-            android:layout_width="0dp"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:background="?attr/selectableItemBackgroundBorderless"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/_42sdp"
+            android:background="@drawable/bg_bottom_nav_pill"
             android:clickable="true"
+            android:contentDescription="@string/nav_wallpapers"
             android:focusable="true"
-            android:contentDescription="@string/nav_wallpapers">
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/space_md">
 
             <ImageView
-                android:layout_width="@dimen/bottom_nav_item"
-                android:layout_height="@dimen/bottom_nav_item"
-                android:layout_gravity="center"
-                android:background="@drawable/bg_bottom_nav_item"
-                android:duplicateParentState="true"
-                android:padding="@dimen/bottom_nav_icon_padding"
+                android:id="@+id/ivNavWallpapers"
+                android:layout_width="@dimen/_20sdp"
+                android:layout_height="@dimen/_20sdp"
+                android:contentDescription="@null"
                 android:src="@drawable/ic_wallpaper"
-                android:contentDescription="@string/nav_wallpapers"
-                app:tint="@color/bottom_nav_icon_tint" />
-        </FrameLayout>
+                app:tint="@color/white" />
 
-        <FrameLayout
+            <TextView
+                android:id="@+id/tvNavWallpapers"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_6sdp"
+                android:maxLines="1"
+                android:text="@string/title_home"
+                android:textColor="@color/white"
+                android:textSize="@dimen/text_caption_sm"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
             android:id="@+id/navLive"
             android:layout_width="0dp"
-            android:layout_height="match_parent"
+            android:layout_height="@dimen/_42sdp"
             android:layout_weight="1"
-            android:background="?attr/selectableItemBackgroundBorderless"
             android:clickable="true"
+            android:contentDescription="@string/nav_live"
             android:focusable="true"
-            android:contentDescription="@string/nav_live">
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/space_md">
 
             <ImageView
-                android:layout_width="@dimen/bottom_nav_item"
-                android:layout_height="@dimen/bottom_nav_item"
-                android:layout_gravity="center"
-                android:background="@drawable/bg_bottom_nav_item"
-                android:duplicateParentState="true"
-                android:padding="@dimen/bottom_nav_icon_padding"
+                android:id="@+id/ivNavLive"
+                android:layout_width="@dimen/_20sdp"
+                android:layout_height="@dimen/_20sdp"
+                android:contentDescription="@null"
                 android:src="@drawable/ic_live"
-                android:contentDescription="@string/nav_live"
-                app:tint="@color/bottom_nav_icon_tint" />
-        </FrameLayout>
+                app:tint="?attr/colorOnSurfaceVariant" />
 
-        <FrameLayout
+            <TextView
+                android:id="@+id/tvNavLive"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_6sdp"
+                android:maxLines="1"
+                android:text="@string/nav_live"
+                android:textColor="@color/white"
+                android:textSize="@dimen/text_caption_sm"
+                android:textStyle="bold"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <LinearLayout
             android:id="@+id/navFavorites"
             android:layout_width="0dp"
-            android:layout_height="match_parent"
+            android:layout_height="@dimen/_42sdp"
             android:layout_weight="1"
-            android:background="?attr/selectableItemBackgroundBorderless"
             android:clickable="true"
+            android:contentDescription="@string/nav_favorites"
             android:focusable="true"
-            android:contentDescription="@string/nav_favorites">
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/space_md">
 
             <ImageView
-                android:layout_width="@dimen/bottom_nav_item"
-                android:layout_height="@dimen/bottom_nav_item"
-                android:layout_gravity="center"
-                android:background="@drawable/bg_bottom_nav_item"
-                android:duplicateParentState="true"
-                android:padding="@dimen/bottom_nav_icon_padding"
+                android:id="@+id/ivNavFavorites"
+                android:layout_width="@dimen/_20sdp"
+                android:layout_height="@dimen/_20sdp"
+                android:contentDescription="@null"
                 android:src="@drawable/ic_favorite"
-                android:contentDescription="@string/nav_favorites"
-                app:tint="@color/bottom_nav_icon_tint" />
-        </FrameLayout>
+                app:tint="?attr/colorOnSurfaceVariant" />
 
-        <FrameLayout
+            <TextView
+                android:id="@+id/tvNavFavorites"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_6sdp"
+                android:maxLines="1"
+                android:text="@string/tab_saved"
+                android:textColor="@color/white"
+                android:textSize="@dimen/text_caption_sm"
+                android:textStyle="bold"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <LinearLayout
             android:id="@+id/navSettings"
             android:layout_width="0dp"
-            android:layout_height="match_parent"
+            android:layout_height="@dimen/_42sdp"
             android:layout_weight="1"
-            android:background="?attr/selectableItemBackgroundBorderless"
             android:clickable="true"
+            android:contentDescription="@string/nav_settings"
             android:focusable="true"
-            android:contentDescription="@string/nav_settings">
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/space_md">
 
             <ImageView
-                android:layout_width="@dimen/bottom_nav_item"
-                android:layout_height="@dimen/bottom_nav_item"
-                android:layout_gravity="center"
-                android:background="@drawable/bg_bottom_nav_item"
-                android:duplicateParentState="true"
-                android:padding="@dimen/bottom_nav_icon_padding"
+                android:id="@+id/ivNavSettings"
+                android:layout_width="@dimen/_20sdp"
+                android:layout_height="@dimen/_20sdp"
+                android:contentDescription="@null"
                 android:src="@drawable/ic_settings"
-                android:contentDescription="@string/nav_settings"
-                app:tint="@color/bottom_nav_icon_tint" />
-        </FrameLayout>
+                app:tint="?attr/colorOnSurfaceVariant" />
+
+            <TextView
+                android:id="@+id/tvNavSettings"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_6sdp"
+                android:maxLines="1"
+                android:text="@string/nav_settings"
+                android:textColor="@color/white"
+                android:textSize="@dimen/text_caption_sm"
+                android:textStyle="bold"
+                android:visibility="gone" />
+        </LinearLayout>
     </LinearLayout>
 </com.google.android.material.card.MaterialCardView>

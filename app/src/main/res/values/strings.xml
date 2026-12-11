@@ -1,5 +1,6 @@
 <resources>
-    <string name="app_name">Mobile Wallpaper</string>
+    <string name="app_name">Visora: 4K &amp; Live Wallpapers</string>
+    <string name="brand_name" translatable="false">Visora</string>
     <string name="app_tagline">Wallpapers that speak to you</string>
 
     <!-- Content descriptions -->
@@ -42,6 +43,13 @@
     <string name="cd_filter">Filter and sort</string>
     <string name="search_hint">Search wallpapers</string>
     <string name="featured_cta">Tap to explore</string>
+    <string name="home_studio_overline">STUDIO</string>
+    <string name="home_badge_hd">4K</string>
+    <string name="filter_all">All</string>
+    <string name="filter_trending">Trending</string>
+    <string name="filter_latest">Fresh</string>
+    <string name="filter_popular">Popular</string>
+    <string name="filter_live">Live</string>
 
     <!-- Search -->
     <string name="title_search">Search</string>
@@ -94,7 +102,7 @@
     <string name="cd_live_preview">Live wallpaper preview</string>
     <string name="live_badge">LIVE</string>
     <string name="action_set_live_wallpaper">Set Live Wallpaper</string>
-    <string name="live_wallpaper_label">Mobile Wallpaper — Live</string>
+    <string name="live_wallpaper_label">Visora — Live</string>
     <string name="live_wallpaper_desc">Animated live wallpaper</string>
     <string name="empty_live_title">No live wallpapers</string>
     <string name="empty_live_message">Check back soon for animated wallpapers.</string>
@@ -157,7 +165,7 @@
     <string name="about_title">About</string>
     <string name="about_version">Version %1$s</string>
     <string name="about_description">A hand-picked collection of high-quality wallpapers — devotional, nature, and more — with instant apply to your home and lock screens.</string>
-    <string name="feedback_subject">Feedback — Mobile Wallpaper v%1$s</string>
+    <string name="feedback_subject">Feedback — Visora v%1$s</string>
     <string name="error_no_email">No email app found</string>
     <string name="legal_privacy_title">Privacy Policy</string>
     <string name="legal_terms_title">Terms of Use</string>
@@ -215,12 +223,28 @@
     <string name="quality_dialog_title">Download quality</string>
     <string name="msg_cache_cleared">Cache cleared</string>
     <string name="msg_theme_dynamic_unavailable">Material You needs Android 12 or newer</string>
-    <string name="share_app_subject">Mobile Wallpaper</string>
-    <string name="share_app_text">Check out Mobile Wallpaper for stunning HD &amp; live wallpapers!\n\nhttps://play.google.com/store/apps/details?id=%1$s</string>
+    <string name="share_app_subject">Visora: 4K &amp; Live Wallpapers</string>
+    <string name="share_app_text">Check out Visora for stunning 4K HD &amp; live wallpapers!\n\nhttps://play.google.com/store/apps/details?id=%1$s</string>
     <string name="error_no_store">Couldn\'t open the Play Store.</string>
 
     <!-- Analytics event / param names -->
     <string name="analytics_screen_home" translatable="false">home</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_daily_name">Daily Wallpaper Picks</string>
+    <string name="notif_channel_daily_desc">Daily reminders for fresh 4K and live wallpapers</string>
+    <string name="notif_channel_push_name">Featured &amp; New Releases</string>
+    <string name="notif_channel_push_desc">Notifications for new collections and featured wallpapers</string>
+    <string name="notif_daily_title">Fresh 4K Wallpapers Ready</string>
+    <string name="notif_daily_body">Discover today\'s curated dark, AMOLED, and live wallpapers in Visora.</string>
+    <string name="settings_section_notifications">Notifications</string>
+    <string name="settings_daily_notifications">Daily wallpaper reminder</string>
+    <string name="settings_daily_notifications_desc">Get a daily pick for fresh 4K wallpapers</string>
+    <string name="msg_notification_permission_denied">Enable notification permission in settings to receive reminders</string>
+
+    <!-- In-app update -->
+    <string name="update_downloaded_message">A new version of Visora is ready</string>
+    <string name="action_restart">Restart</string>
 
     <plurals name="wallpaper_count">
         <item quantity="one">%d wallpaper</item>
